@@ -1,38 +1,38 @@
 {
-  "name": "mercator/wn-secret-plugin",
-  "description": "WinterCMS plugin providing temporary signed links for internal files and URLs (Twig filter/function `secret`).",
-  "type": "winter-plugin",
-  "license": "MIT",
-  "authors": [
-    {
-      "name": "Helmut Kaufmann",
-       "email": "helmut@mercator.li",
-      "role": "Developer"
-    }
-  ],
-  "require": {
-    "php": ">=8.0"
-  },
-  "autoload": {
-    "psr-4": {
-      "Mercator\\Secret\\": ""
-    }
-  },
-  "extra": {
-    "winter": {
-      "plugin": "Mercator.Secret"
-    }
-  },
-  "keywords": [
-    "wintercms",
-    "winter",
-    "plugin",
-    "secret",
-    "signed",
-    "urls",
-    "files",
-    "downloads"
-  ],
-  "minimum-stability": "stable",
-  "prefer-stable": true
+    "name": "mercator/wn-secret-plugin",
+    "description": "WinterCMS plugin providing temporary signed links for internal files and URLs (Twig filter/function `secret`).",
+    "type": "winter-plugin",
+    "license": "MIT",
+    "authors": [
+        {
+            "name": "Helmut Kaufmann",
+            "email": "software@mercator.li",
+            "role": "Original Author"
+        }
+    ],
+    "require": {
+        "php": ">=8.0"
+    },
+    "autoload": {
+        "psr-4": {
+            "Mercator\\Secret\\": ""
+        }
+    },
+    "extra": {
+        "winter": {
+            "plugin": "Mercator.Secret"
+        }
+    },
+    "keywords": [
+        "wintercms",
+        "winter",
+        "plugin",
+        "secret",
+        "signed",
+        "urls",
+        "files",
+        "downloads"
+    ],
+    "minimum-stability": "stable",
+    "prefer-stable": true
 }
