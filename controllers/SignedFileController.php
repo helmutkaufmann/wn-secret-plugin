@@ -71,7 +71,7 @@ class SignedFileController extends Controller
         try {
             $response = Http::withOptions([
                 'stream' => true,
-                'verify' => false, // allow self-signed certs internally
+                'verify' => (bool) config('mercator.secret::config.verify_ssl', true),
                 'timeout' => 30,
             ])->get($url);
 
